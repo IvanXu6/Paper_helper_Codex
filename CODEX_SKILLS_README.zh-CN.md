@@ -1,16 +1,15 @@
 # Codex Skills 安装与挂载说明
 
-本文记录本机已安装的 Codex Skills、OpenAI 官方插件现状，以及在 Codex 中自动挂载和手动触发的方法。
+本文记录一组常用 Codex Skills、OpenAI 官方插件能力，以及在 Codex 中自动挂载和手动触发的方法。
 
-## 安装位置
+## 常见安装位置
 
 - 用户级 Skills 目录：`%USERPROFILE%\.codex\skills`
 - OpenAI 官方插件缓存：`%USERPROFILE%\.codex\plugins\cache`
-- 本次安装日期：2026-06-29
 
 ## Codex 兼容性审计
 
-本次保留为“已安装”的条目都满足 Codex Skill 的基本装载形态：
+建议保留或安装的条目应满足 Codex Skill 的基本装载形态：
 
 - 每个 Skill 都位于 `%USERPROFILE%\.codex\skills\<skill-name>\`
 - 每个目录都有 `SKILL.md`
@@ -51,7 +50,7 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 
 注意：Codex 的 Skill 触发通常不是 Claude Code 那种真实 slash command。`xiaowei-goal` 会把需求整理成 `/goal` 风格命令文本，但 `/goal` 本身是否可执行，取决于当前 Codex 环境是否安装了对应的 goal/automation 能力。
 
-## 已安装 Skills
+## 推荐 Skills
 
 ### 1. Superpowers / NBL Superpowers
 
@@ -60,7 +59,7 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 - `CoachSteff/superpowers-skill`
 - `icefrag/nbl-superpowers`
 
-已安装：
+可选条目：
 
 - `superpowers-skill`
 - `nbl.brainstorming`
@@ -95,12 +94,12 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 
 ### 2. OpenAI 官方插件
 
-本机已存在官方插件缓存：
+Codex Desktop 常见官方插件缓存包括：
 
 - `openai-bundled`
 - `openai-primary-runtime`
 
-这些不是安装在 `skills` 目录里的第三方 Skill，而是 Codex Desktop 插件能力。当前会话已暴露的官方能力包括：
+这些不是安装在 `skills` 目录里的第三方 Skill，而是 Codex Desktop 插件能力。常见能力包括：
 
 - 浏览器/Chrome 控制
 - 文档、PDF、表格、演示文稿处理
@@ -127,7 +126,7 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 
 - `siuserxiaowei/xiaowei-goal`
 
-已安装：
+可选条目：
 
 - `xiaowei-goal`
 
@@ -150,7 +149,7 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 
 - `Yaohua-Leo/github-repo-orient-skill`
 
-已安装：
+可选条目：
 
 - `github-repo-orient`
 
@@ -173,7 +172,7 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 
 - `TwilightXQY/humanizer-zh-codex`
 
-已安装：
+可选条目：
 
 - `humanizer-zh-codex`
 
@@ -196,7 +195,7 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 
 - `nexu-io/open-design`
 
-已安装核心子集：
+可选核心子集：
 
 - `design-brief`
 - `brandkit`
@@ -228,7 +227,7 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 
 详细引用页：[PAPER_RELATED_SKILLS_REFERENCE.zh-CN.md](PAPER_RELATED_SKILLS_REFERENCE.zh-CN.md)
 
-已安装：
+可选条目：
 
 - `jupyter-notebook`
 - `literature-evidence-ledger`
@@ -259,13 +258,13 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 使用 $acl-latex-compliance 检查 ACL LaTeX 投稿格式
 使用 $jupyter-notebook 复核这个实验 notebook
 ```
-## 未安装或需确认
+## 未覆盖或需确认
 
 ### Claude-men
 
-目前没有安装。
+未作为默认推荐项。
 
-原因：用 `Claude-men`、`claude-men`、`Claude men`、`SKILL.md` 等关键词没有找到足够明确的 Codex Skill 源仓库。为保证“安装的内容都是用于 Codex 的”，没有把不确定仓库或 Claude Code 插件本体强行安装。
+原因：用 `Claude-men`、`claude-men`、`Claude men`、`SKILL.md` 等关键词通常难以定位足够明确的 Codex Skill 源仓库。为保证条目适用于 Codex，建议不要把不确定仓库或 Claude Code 插件本体强行安装。
 
 如果你能提供它的 GitHub URL 或准确仓库名，可以按下面方式安装：
 
@@ -273,9 +272,9 @@ Codex 里更稳妥的手动触发方式是直接点名 Skill：
 安装这个 Codex Skill：https://github.com/<owner>/<repo>
 ```
 
-## 本次安装命令摘要
+## 安装命令示例
 
-使用的是 Codex 自带 `skill-installer`：
+可使用 Codex 自带 `skill-installer`：
 
 ```powershell
 python %USERPROFILE%\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py --repo <owner>/<repo> --path <skill-path>

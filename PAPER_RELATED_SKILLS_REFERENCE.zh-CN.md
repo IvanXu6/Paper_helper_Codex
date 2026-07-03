@@ -1,6 +1,6 @@
 # 论文相关 Codex Skills 引用页
 
-本文统一记录论文写作、文献证据、实验审计、ARR/ACL 投稿相关 Skills。安装位置均为：`%USERPROFILE%\.codex\skills`。
+本文统一记录论文写作、文献证据、实验审计、ARR/ACL 投稿相关 Skills。默认可安装到：`%USERPROFILE%\.codex\skills`。
 
 ## 总览
 
@@ -51,7 +51,7 @@
 
 ### `literature-evidence-ledger`
 
-来源：本地创建的论文相关 Codex Skill。
+来源：本仓库提供的论文相关 Codex Skill。
 
 作用：把论文中的关键主张、引用文献、证据类型和支撑强度整理成可审计台账。它强调“每个主张必须能追溯到文献或数据”。
 
@@ -59,7 +59,7 @@
 
 ### `citation-grounding-auditor`
 
-来源：本地创建的论文相关 Codex Skill。
+来源：本仓库提供的论文相关 Codex Skill。
 
 作用：检查引用是否真正支撑正文主张。它适合发现引用堆砌、错引、弱引用、二手引用冒充一手证据、引用不匹配和可能的幻觉文献。
 
@@ -67,7 +67,7 @@
 
 ### `evaluation-validity-auditor`
 
-来源：本地创建的论文相关 Codex Skill。
+来源：本仓库提供的论文相关 Codex Skill。
 
 作用：审计实验评估设计是否能支撑论文结论，重点看数据集、指标、baseline、公平性、消融、泛化和结论边界。
 
@@ -75,7 +75,7 @@
 
 ### `experiment-statistics-auditor`
 
-来源：本地创建的论文相关 Codex Skill。
+来源：本仓库提供的论文相关 Codex Skill。
 
 作用：检查实验统计报告是否可靠，包括显著性检验、置信区间、效应量、样本量、随机种子、多重比较和方差报告。
 
@@ -83,7 +83,7 @@
 
 ### `arr-review-simulator`
 
-来源：本地创建的论文相关 Codex Skill。
+来源：本仓库提供的论文相关 Codex Skill。
 
 作用：模拟 ACL Rolling Review 风格审稿，输出 summary、strengths、weaknesses、questions、reproducibility/ethics notes、score risk 和 rebuttal priorities。
 
@@ -91,15 +91,15 @@
 
 ### `acl-latex-compliance`
 
-来源：本地创建的论文相关 Codex Skill。
+来源：本仓库提供的论文相关 Codex Skill。
 
 作用：检查 ACL/ARR LaTeX 投稿格式风险，包括模板、匿名、页数、参考文献、附录、图表、宏包和 camera-ready 差异。
 
 注意：ACL/ARR 规则会随年份变化。正式提交前必须核对目标会议或 ARR 官方最新 CFP、author guideline 和 style 文件。
 
-## 安装和挂载状态
+## 安装和挂载方式
 
-这些 Skills 均已安装到用户级目录，并有 `SKILL.md`：
+安装后通常位于用户级目录，并保留 `SKILL.md`：
 
 ```text
 %USERPROFILE%\.codex\skills\jupyter-notebook
