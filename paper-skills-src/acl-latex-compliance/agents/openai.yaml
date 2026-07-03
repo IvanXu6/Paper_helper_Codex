@@ -1,0 +1,6 @@
+interface:
+  display_name: "ACL LaTeX Compliance"
+  short_description: "Check ACL or ARR LaTeX submission compliance"
+  default_prompt: "Use $acl-latex-compliance to check ACL LaTeX formatting, anonymity, and submission compliance."
+policy:
+  allow_implicit_invocation: true

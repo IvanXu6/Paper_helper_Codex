@@ -1,0 +1,6 @@
+interface:
+  display_name: "Evaluation Validity Auditor"
+  short_description: "Audit experiment evaluation and claim validity"
+  default_prompt: "Use $evaluation-validity-auditor to audit whether the evaluation design supports the paper claims."
+policy:
+  allow_implicit_invocation: true

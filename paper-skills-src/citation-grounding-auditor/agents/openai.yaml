@@ -1,0 +1,6 @@
+interface:
+  display_name: "Citation Grounding Auditor"
+  short_description: "Audit whether citations support paper claims"
+  default_prompt: "Use $citation-grounding-auditor to audit whether each citation grounds the claims in this manuscript."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Literature Evidence Ledger"
+  short_description: "Paper evidence ledger and claim-source tracking"
+  default_prompt: "Use $literature-evidence-ledger to build an evidence ledger for this paper or research question."
+policy:
+  allow_implicit_invocation: true

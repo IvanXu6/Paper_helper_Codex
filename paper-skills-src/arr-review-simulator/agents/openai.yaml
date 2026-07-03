@@ -1,0 +1,6 @@
+interface:
+  display_name: "ARR Review Simulator"
+  short_description: "Simulate ARR-style NLP paper peer review"
+  default_prompt: "Use $arr-review-simulator to simulate an ARR-style review for this NLP paper."
+policy:
+  allow_implicit_invocation: true

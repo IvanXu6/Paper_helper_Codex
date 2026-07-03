@@ -1,0 +1,6 @@
+interface:
+  display_name: "Experiment Statistics Auditor"
+  short_description: "Audit statistics, significance, and uncertainty"
+  default_prompt: "Use $experiment-statistics-auditor to audit statistical tests, effect sizes, and uncertainty reporting."
+policy:
+  allow_implicit_invocation: true
